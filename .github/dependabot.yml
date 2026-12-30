@@ -1,0 +1,12 @@
+version: 2
+updates:
+  # The package itself. The example app (example/) is left out on purpose: it isn't shipped.
+  # A library: Dependabot widens a version range only when a new release falls outside it.
+  - package-ecosystem: "pub"
+    directory: "/"
+    schedule: { interval: "weekly" }
+    cooldown: { default-days: 3 }
+    groups:
+      minor-and-patch:
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
